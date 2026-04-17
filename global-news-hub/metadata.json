@@ -1,0 +1,6 @@
+{
+  "name": "Global News Hub",
+  "description": "A high-performance news aggregator displaying 200+ trending global and Korean news stories using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

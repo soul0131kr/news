@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mono: 'Courier New', Courier, monospace;
+  --font-serif: 'Georgia', serif;
+  
+  --color-bg: #E4E3E0;
+  --color-ink: #141414;
+  --color-accent: #E11D48;
+  --color-line: rgba(20, 20, 20, 0.2);
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-ink font-sans antialiased text-[13px] leading-tight;
+  }
+}
+
+/* Professional Polish Component Styles */
+.brand-text {
+  @apply font-serif text-[28px] font-extrabold italic tracking-tight;
+}
+
+.ticker-text {
+  @apply font-mono text-[11px] uppercase tracking-wider flex gap-6;
+}
+
+.layout-grid {
+  @apply grid flex-1 overflow-hidden;
+  grid-template-columns: 240px 1fr;
+}
+
+.sidebar-border {
+  @apply border-r border-ink p-6 flex flex-col gap-8;
+}
+
+.nav-label {
+  @apply text-[11px] uppercase tracking-[1px] mb-3 opacity-60 font-bold;
+}
+
+.nav-link {
+  @apply py-2 border-b border-line cursor-pointer flex justify-between items-center transition-all;
+}
+
+.nav-link-active {
+  @apply font-bold border-b-2 border-ink;
+}
+
+.data-table-header {
+  @apply grid px-6 py-3 border-b border-ink font-serif italic text-[11px] uppercase opacity-70;
+  grid-template-columns: 50px 1fr 100px 120px 100px;
+}
+
+.data-row-layout {
+  @apply grid px-6 py-2.5 border-b border-line transition-all duration-200 cursor-pointer items-center;
+  grid-template-columns: 50px 1fr 100px 120px 100px;
+}
+
+.data-row-layout:hover {
+  @apply bg-ink text-bg;
+}
+
+.data-row-layout:hover .accent-metric {
+  @apply text-bg opacity-100;
+}
+
+.accent-metric {
+  @apply text-accent font-bold font-mono text-right;
+}
+
+.mono-metric {
+  @apply font-mono opacity-60 text-right;
+}
+
+.region-box {
+  @apply text-[10px] uppercase border border-current px-1.5 py-0.5 rounded-sm w-fit self-center font-bold;
+}
+
+.footer-bar {
+  @apply h-10 bg-ink text-bg flex items-center justify-between px-6 font-mono text-[11px];
+}
